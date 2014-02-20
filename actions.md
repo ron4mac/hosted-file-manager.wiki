@@ -2,9 +2,13 @@
 
 **copy**  
 
-**copy/paste**  
+**- copy/paste -**  
+Useage: Select files and folders in one area, then click 'copy/paste'.
+Move to another area.
+Click 'copy/paste' again to copy previously selected items to the current area.
 
-**delete**  
+**- delete -**  
+Delete selected files and folders.
 
 **- download -**  
 Download selected file(s).
