@@ -1,10 +1,11 @@
-**archive**  
+**- archive -**  
 
-**copy**  
+**- copy -**  
+Legacy
 
 **- copy/paste -**  
 Useage: Select files and folders in one area, then click 'copy/paste'.
-Move to another area.
+Navigate to another area.
 Click 'copy/paste' again to copy previously selected items to the current area.
 
 **- delete -**  
@@ -18,24 +19,32 @@ Multiple selected files will be zipped into one download.
 Duplicate selected file.
 Adds a number to the end of duplicate name to make it unique.
 
-**mark**  
+**- mark -**  
 
-**move**  
+**- move -**  
+Legacy
 
-**move/to**  
+**- move/to -**  
+Useage: Select files and folders in one area, then click 'move/to'.
+Navigate to another area.
+Click 'move/to' again to move previously selected items to the current area.
 
-**new**  
+**- new -**  
+Create a new file or folder in the current area.
 
-**refresh**  
+**- refresh -**  
+Refresh the display of the current area.
 
-**rename**  
+**- rename -**  
+Rename the selected file or folder.
 
-**search**  
+**- search -**  
+Search for named files/folders or file content.
 
-**upload**  
+**- upload -**  
 
-**webview**  
+**- webview -**  
 
-**jextract**  
+**- jextract -**  
 
-**update**  
+**- update -**  
