@@ -1,17 +1,17 @@
-### archive
-### copy
-### copy/paste
-### delete
-### download
-### duplicate
-### mark
-# move
-# move/to
-# new
-# refresh
-# rename
-# search
-# upload
-# webview
-# jextract
-# update
+**archive**  
+**copy**  
+**copy/paste**  
+**delete**  
+**download**  
+**duplicate**  
+**mark**  
+**move**  
+**move/to**  
+**new**  
+**refresh**  
+**rename**  
+**search**  
+**upload**  
+**webview**  
+**jextract**  
+**update**  
