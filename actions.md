@@ -7,11 +7,11 @@
 **delete**  
 
 **- download -**  
-Download selected file(s).  
+Download selected file(s).
 Multiple selected files will be zipped into one download.
 
 **- duplicate -**  
-Duplicate selected file.  
+Duplicate selected file.
 Adds a number to end of duplicate name to make it unique.
 
 **mark**  
