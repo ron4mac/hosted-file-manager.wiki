@@ -16,7 +16,7 @@ Download selected file(s).
 Multiple selected files will be zipped into one download.
 
 **- duplicate -**  
-Duplicate selected file.
+Duplicate selected file or folder.
 Adds a number to the end of duplicate name to make it unique.
 
 **- mark -**  
