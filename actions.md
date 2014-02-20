@@ -6,9 +6,10 @@
 
 **delete**  
 
-**download**  
-	Download selected file(s).
-	Multiple selected files will be zipped into one download.
+**=download**  
+
+Download selected file(s).  
+Multiple selected files will be zipped into one download.
 
 **duplicate**  
   Duplicate selected file.  
