@@ -8,7 +8,7 @@
 
 **download**  
 	Download selected file(s).  
-Multiple selected files will be zipped into one download.  
+	Multiple selected files will be zipped into one download.  
 
 **duplicate**  
   Duplicate selected file.  
