@@ -8,48 +8,48 @@ Useage: Select files and folders in one area, then click 'copy/paste'.
 Navigate to another area.
 Click 'copy/paste' again to copy previously selected items to the current area.
 
-**- delete -**  
+**-- delete**  
 Delete selected files and folders.
 
-**- download -**  
+**-- download**  
 Download selected file(s).
 Multiple selected files will be zipped into one download.
 
-**- duplicate -**  
+**-- duplicate**  
 Duplicate selected file or folder.
 Adds a number to the end of duplicate name to make it unique.
 
-**- mark -**  
+**-- mark**  
 
-**- move -**  
+**-- move**  
 Legacy
 
-**- move/to -**  
+**-- move/to**  
 Useage: Select files and folders in one area, then click 'move/to'.
 Navigate to another area.
 Click 'move/to' again to move previously selected items to the current area.
 
-**- new -**  
+**-- new**  
 Create a new file or folder in the current area.
 
-**- refresh -**  
+**-- refresh**  
 Refresh the display of the current area.
 
-**- rename -**  
+**-- rename**  
 Rename the selected file or folder.
 
-**- search -**  
+**-- search**  
 Search for named files/folders or file content.  
 (shortcut for CLI 'find' and 'grep' commands)
 
-**- upload -**  
+**-- upload**  
 Allows multiple, concurrent file uploads.
 
-**- webview -**  
+**-- webview**  
 Opens the selected file in your browser as a new (pop-up) window.
 
-**- jextract -**  
+**-- jextract**  
 (mostly experimental)  
 If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the /tmp directory.
 
-**- update -**  
+**-- update**  
