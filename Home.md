@@ -1,5 +1,4 @@
 Welcome to the hosted-file-manager wiki!
 
-File [[actions]].
-
+File [[actions]].  
 Command line [[interface]]. 
