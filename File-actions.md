@@ -39,11 +39,14 @@ Refresh the display of the current area.
 Rename the selected file or folder.
 
 **- search -**  
-Search for named files/folders or file content.
+Search for named files/folders or file content.  
+(shortcut for CLI 'find' and 'grep' commands)
 
 **- upload -**  
+Allows multiple, concurrent file uploads.
 
 **- webview -**  
+Opens the selected file in your browser as a new (pop-up) window.
 
 **- jextract -**  
 (mostly experimental)  
