@@ -1,0 +1,1 @@
+There is a command line input area at the bottom of the screen. This can be used to attempt to execute shell commands. The ? to the right of the command line will bring up pre-formed commands. You can add your own by creating the file "my_cliref.html". (see cliref.html)
