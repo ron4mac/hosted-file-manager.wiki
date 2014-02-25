@@ -46,5 +46,7 @@ Search for named files/folders or file content.
 **- webview -**  
 
 **- jextract -**  
+(mostly experimental)  
+If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the /tmp directory.
 
 **- update -**  
