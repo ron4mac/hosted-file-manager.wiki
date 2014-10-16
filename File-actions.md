@@ -41,7 +41,7 @@ Search for named files/folders or file content.
 (shortcut for CLI 'find' and 'grep' commands)
 
 **-- transfer**  
-Transfer files from or to another url.
+Transfer files from or to another URL.
 
 **-- upload**  
 Allows multiple, concurrent file uploads.  
