@@ -1,0 +1,1 @@
+Place in an appropriate spot in your hosted space. It is strongly advised that you password protect the directory. Configurable files are _cfg.php_ and _fmx.ini_. See _sample.user.ini_ for an example of a _.user.ini_ file useable to adjust PHP setting for the directory.
