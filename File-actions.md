@@ -5,7 +5,7 @@ zip, tar, gz, bz2
 Useage: Select files and folders in one area, then click 'copy/paste'.
 Navigate to another area.
 Click 'copy/paste' again to copy previously selected items to the current area.
-Right-click to view or clear copy/paste buffer.
+Right-click to view or clear 'copy/paste' buffer.
 
 **-- delete**  
 Delete selected files and folders. Only verifies delete for multiple files - single files will be deleted immediately.
@@ -19,11 +19,13 @@ Duplicate selected file or folder.
 Adds a number to the end of duplicate name to make it unique.
 
 **-- mark**  
+Right-click to view or clear 'mark' buffer.
 
 **-- move/to**  
 Useage: Select files and folders in one area, then click 'move/to'.
 Navigate to another area.
 Click 'move/to' again to move previously selected items to the current area.
+Right-click to view or clear 'move/to' buffer.
 
 **-- new**  
 Create a new file or folder in the current area.
