@@ -47,6 +47,9 @@ Right-click for options including chunked upload.
 **-- webview**  
 Opens the selected file in your browser as a new (pop-up) window.
 
+**-- develop**  
+minimize: Minimize selected javascript file using Google closure compiler
+
 **-- jextract**  
 (mostly experimental)  
 If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the /tmp directory.
