@@ -40,6 +40,9 @@ Rename the selected file or folder.
 Search for named files/folders or file content.  
 (shortcut for CLI 'find' and 'grep' commands)
 
+**-- transfer**  
+Transfer files from or to another url.
+
 **-- upload**  
 Allows multiple, concurrent file uploads.  
 Right-click for options including chunked upload.
