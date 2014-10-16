@@ -1,9 +1,11 @@
 **-- archive**  
+zip, tar, gz, bz2
 
 **-- copy/paste**  
 Useage: Select files and folders in one area, then click 'copy/paste'.
 Navigate to another area.
 Click 'copy/paste' again to copy previously selected items to the current area.
+Right-click to view or clear copy/paste buffer.
 
 **-- delete**  
 Delete selected files and folders. Only verifies delete for multiple files - single files will be deleted immediately.
@@ -37,7 +39,8 @@ Search for named files/folders or file content.
 (shortcut for CLI 'find' and 'grep' commands)
 
 **-- upload**  
-Allows multiple, concurrent file uploads.
+Allows multiple, concurrent file uploads.  
+Right-click for options including chunked upload.
 
 **-- webview**  
 Opens the selected file in your browser as a new (pop-up) window.
@@ -46,4 +49,5 @@ Opens the selected file in your browser as a new (pop-up) window.
 (mostly experimental)  
 If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the /tmp directory.
 
-**-- update**  
+**-- ?**  
+Get version information and check for update.
