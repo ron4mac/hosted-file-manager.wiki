@@ -8,7 +8,7 @@ Click 'copy/paste' again to copy previously selected items to the current area.
 Right-click to view or clear 'copy/paste' buffer.
 
 **-- delete**  
-Delete selected files and folders. Only verifies delete for multiple files - single files will be deleted immediately.
+Delete selected files and folders. Only verifies delete for multiple selected files/folders - a single file/folder will be deleted immediately.
 
 **-- download**  
 Download selected file(s).
