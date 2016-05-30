@@ -19,7 +19,7 @@ Duplicate selected file or folder.
 Adds a number to the end of duplicate name to make it unique.
 
 **-- mark**  
-Accumulates a list of files/folders for macro substitution in the command line interface. Double dollar signs ($$) in the command line will be replaced by the file list. Right-click to view or clear 'mark' buffer.
+Accumulates a list of files/folders for macro substitution in the command line interface. Double dollar signs ($$) in the command line will be replaced by the file list. Right-click to view or clear the 'mark' buffer.
 
 **-- move/to**  
 Useage: Select files and folders in one area, then click 'move/to'.
