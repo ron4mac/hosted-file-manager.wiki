@@ -8,7 +8,7 @@ Click 'copy/paste' again to copy previously selected items to the current area.
 Right-click to view or clear 'copy/paste' buffer.
 
 **-- delete**  
-Delete selected files and folders. Only verifies delete for multiple selected files/folders - a single file/folder will be deleted immediately. Files will actually be moved to a trash folder (\<user_home\>/tmp/Trash). The number of files/folders in the trash (no recursion) will be displayed next to the 'delete' menu item. A contextual delete menu provides true immediate file deletion and trash empty actions.
+Delete selected files and folders. Only verifies delete for multiple selected files/folders - a single file/folder will be deleted immediately. Files will actually be moved to a trash folder (\<user_home\>/tmp/Trash). The number of files/folders in the trash (no recursion) will be displayed next to the 'delete' menu item. A contextual delete menu (right click) provides true immediate file deletion and trash empty actions.
 
 **-- download**  
 Download selected file(s).
