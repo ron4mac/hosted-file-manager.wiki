@@ -50,12 +50,26 @@ Right-click for options including chunked upload.
 **-- webview**  
 Opens the selected file in your browser as a new (pop-up) window.
 
-**-- develop**  
-minimize: Minimize selected javascript file using Google closure compiler
+###Developer Menu
+This drop down menu has items useful for those doing software development on the web.
+
+**-- gitter**
+Provides simple git workflow (pull, commit, push, status) for a selected .git folder
 
 **-- jextract**  
 (mostly experimental)  
-If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the /tmp directory.
+If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the \<user_home\>/tmp directory as joomext.
+
+**-- minimize**  
+Minimize selected javascript file using Google closure compiler
+
+**-- sqlite3**  
+Create, view and edit Sqlite3 databases with phpLiteAdmin
+
+**-- phpVerReq**  
+Minimize selected javascript file using Google closure compiler
+
+###About
 
 **-- ?**  
 Get version information and check for update.
