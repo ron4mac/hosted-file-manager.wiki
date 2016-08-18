@@ -48,7 +48,8 @@ Allows multiple, concurrent file uploads.
 Right-click for options including chunked upload.
 
 **-- webview**  
-Opens the selected file in your browser as a new (pop-up) window.
+Opens the selected file in your browser as a new (pop-up) window.  
+(hold the shift key to be able to add url parameters)
 
 ###Developer Menu
 This drop down menu has items useful for those doing software development on the web.
