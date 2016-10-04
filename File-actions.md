@@ -61,8 +61,8 @@ Provides simple git workflow (pull, commit, push, status) for a selected .git fo
 (mostly experimental)  
 If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the \<user_home\>/tmp directory as *joomext*.
 
-**-- minimize**  
-Minimize a selected javascript file using Google closure compiler (as \<file\>.min.js).
+**-- minify(.js)**  
+Minify a selected javascript file using Google closure compiler (as \<file\>.min.js).
 
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
