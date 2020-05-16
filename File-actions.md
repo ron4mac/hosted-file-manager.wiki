@@ -45,7 +45,7 @@ Transfer files from or to another URL.
 
 **-- upload**  
 Allows multiple, concurrent file uploads.  
-Right-click for options including chunked upload.  
+Extra large files will automatically be chunk uploaded.  
 (files may also be dragged onto the file area of the display page)
 
 **-- webview**  
