@@ -68,9 +68,6 @@ Minify a selected javascript file using Google closure compiler (as \<file\>.min
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
 
-**-- phpVerReq**  
-Recursively checks all the .php files in the current directory to reasonably suggest the version of PHP that will be required to run the files.
-
 ###About
 
 **-- ?**  
