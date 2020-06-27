@@ -1,3 +1,5 @@
+Files and directories listed on a page can be selected using the associated checkbox. A checkbox click and then shift-click on another can extend the selection/deselection. Some actions below can then be performed on the selections.
+
 **-- archive**  
 zip, tar, gz, bz2
 
