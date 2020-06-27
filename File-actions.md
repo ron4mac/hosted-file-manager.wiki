@@ -54,7 +54,7 @@ Extra large files will automatically be chunk uploaded.
 Opens the selected file in your browser as a new (pop-up) window.  
 (hold the shift key to be able to add url parameters)
 
-###Developer Menu
+### Developer Menu
 This drop down menu has items useful for those doing software development on the web.
 
 **-- gitter**  
@@ -70,7 +70,7 @@ Minify a selected javascript file using Google closure compiler (as \<file\>.min
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
 
-###About
+### About
 
 **-- ?**  
 Get version information and check for update.
