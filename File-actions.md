@@ -23,6 +23,9 @@ Adds a number to the end of duplicate name to make it unique.
 **-- mark**  
 Accumulates a list of files/folders for macro substitution in the command line interface. Double dollar signs ($$) in the command line will be replaced by the file list. Right-click to view or clear the 'mark' buffer.
 
+**-- media**  
+Presents all the media type files in the current directory in a window of viewers/players.
+
 **-- move/to**  
 Useage: Select files and folders in one area, then click 'move/to'.
 Navigate to another area.
