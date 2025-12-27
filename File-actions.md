@@ -1,7 +1,7 @@
 Files and directories listed on a page can be selected using the associated checkbox. A checkbox click and then shift-click on another can extend the selection/deselection. Some actions below can then be performed on the selections.
 
 **-- archive**  
-zip, tar, gz, bz2
+zip, tar, gz, bz2, (view archive)
 
 **-- copy/paste**  
 Useage: Select files and folders in one area, then click 'copy/paste'.
@@ -58,14 +58,14 @@ Opens the selected file in your browser as a new (pop-up) window.
 This drop down menu has items useful for those doing software development on the web.
 
 **-- gitter**  
-Provides simple git workflow (pull, commit, push, status) for a selected .git folder.
+Provides simple git workflow (pull, commit, push, status, diff, revert) for a selected .git folder.
 
 **-- jextract**  
 (mostly experimental)  
 If a Joomla! XML install file is selected where Joomla! has placed it in its hierarchy, an attempt will be made to extract the associated extension. The extracted files, etc. will be saved to the \<user_home\>/tmp directory as *joomext*.
 
 **-- minify(.js)**  
-Minify a selected javascript file using Google closure compiler (as \<file\>.min.js).
+Minify a selected javascript file using Terser or Google closure compiler (as \<file\>.min.js).
 
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
