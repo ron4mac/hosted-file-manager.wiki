@@ -1,3 +1,4 @@
+Many file types (php,js,html,etc) can be edited in a builtin text editor just by clicking on the file's icon.
 Files and directories listed on a page can be selected using the associated checkbox. A checkbox click and then shift-click on another can extend the selection/deselection. Some actions below can then be performed on the selections.
 
 **-- archive**  
