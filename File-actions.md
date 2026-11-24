@@ -59,7 +59,7 @@ Opens the selected file in your browser as a new (pop-up) window.
 (hold the shift key to be able to add url parameters)
 
 ### Developer Menu
-This drop down menu has items useful for those doing software development on the web.
+When enabled in the config, this drop down menu has items useful for those doing software development on the web.
 
 **-- gitter**  
 Provides simple git workflow (pull, commit, push, status, diff, revert) for a selected .git folder.
@@ -73,6 +73,9 @@ Minify a selected javascript file using Terser or Google closure compiler (as \<
 
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
+
+**-- <Tools>**
+Individual plugin(ish) PHP files placed in _src/Etc/tools_ will be available here to run.
 
 ### About
 
