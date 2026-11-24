@@ -74,7 +74,7 @@ Minify a selected javascript file using Terser or Google closure compiler (as \<
 **-- sqlite3**  
 Create, view and edit Sqlite3 databases in the current directory with *phpLiteAdmin*.
 
-**-- (Tools)**
+**-- (Tools)**  
 Individual plugin(ish) PHP files placed in _src/Etc/tools_ will be available here to run.
 
 ### About
